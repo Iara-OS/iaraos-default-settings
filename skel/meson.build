@@ -1,6 +1,6 @@
 skeldir = sysconfdir / 'skel'
 
-# AppCenter Flatpak Remote
+# Optional legacy Flatpak remotes for compatibility builds.
 if get_option('appcenter-flatpak')
     install_subdir(
         'flatpak',
@@ -13,5 +13,4 @@ install_data(
     '.inputrc',
     install_dir: skeldir
 )
-
 

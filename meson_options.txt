@@ -5,8 +5,8 @@ option('apparmor-profiles',
 
 option('appcenter-flatpak',
        type: 'boolean',
-       value: true,
-       description: 'Install configuration files for the AppCenter flatpak remote')
+       value: false,
+       description: 'Optionally install legacy AppCenter and Flathub Flatpak remotes into the user skeleton')
 
 option('default-wallpaper',
        type: 'string',
