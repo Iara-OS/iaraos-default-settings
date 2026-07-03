@@ -80,7 +80,7 @@ toggle-maximized=['<Ctrl><Super>Up']
 unmaximize=['<Alt>F5']
 
 [org.gnome.desktop.wm.preferences:Pantheon]
-button-layout='close:maximize'
+button-layout='close:minimize,maximize'
 mouse-button-modifier='<Super>'
 resize-with-right-button=true
 
