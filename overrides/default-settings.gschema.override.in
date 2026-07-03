@@ -37,8 +37,10 @@ idle-delay=900
 theme-name='elementary'
 
 [org.gnome.desktop.wm.keybindings:Pantheon]
+close=['<Alt>F4']
 # defaults to <Super>Up, replaced by toggle below, so we need to clear it here
 maximize=[]
+minimize=['<Super>Down']
 move-to-workspace-1=['<Super><Alt>1']
 move-to-workspace-2=['<Super><Alt>2']
 move-to-workspace-3=['<Super><Alt>3']
@@ -75,6 +77,7 @@ switch-to-workspace-8=['<Super><Shift>8']
 switch-to-workspace-9=['<Super><Shift>9']
 switch-windows=['<Alt>Tab']
 switch-windows-backward=['<Alt><Shift>Tab']
+toggle-fullscreen=['F11']
 toggle-maximized=['<Ctrl><Super>Up']
 # defaults to <Super>Down used above, so we need to override it
 unmaximize=['<Alt>F5']
